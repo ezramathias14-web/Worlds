@@ -1,0 +1,9 @@
+{
+  "description": "A browser-based 3D world builder where users create, edit, save, publish and explore interactive 3D environments with a working editor, object manipulation, and first-person exploration.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "WORLDS",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "worlds"
+}
